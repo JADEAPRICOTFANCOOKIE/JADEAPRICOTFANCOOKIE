@@ -19,6 +19,4 @@
 <br/> DNI: basic dni criteria, not accepting boundaries, under 15. even though I am a sensitive person myself, I do not like people who are SUPER sensitive (THOSE people iykwim), ableists, proship/darkship, racist, rude people, I do not associate with fandoms at all.
 <br/>
 <br/> GAMES IM INTO: Splatoon, nullscape, Pokemon, Cookie run main 4
-</div> </details>
-
-https://colormytree.me/2026/01KBBHK6DMR5CSVEYADWZMX4QV
+</div> </details
